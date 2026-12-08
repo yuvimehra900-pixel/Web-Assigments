@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .con{
+            height: 500px;
+            display: flex;
+            align-items: center;
+            justify-content: space-evenly;
+            background-color: blanchedalmond;
+        }
+        .square{
+            border-radius: 10px;
+            height: 100px;
+            width: 100px;
+            color: white;
+            text-align: center;
+            line-height: 100px;
+            border: 1px solid black;
+            animation-duration: 3s;
+            animation-iteration-count: infinite;
+         }
+         .s1{
+            background-color: red;
+            animation-name: colour;
+         }
+         @keyframes colour{
+            from{
+                background-color: red;
+            }
+            to{
+                background-color: blue;
+            }
+         }
+         .s2{
+            background-color: blueviolet;
+            animation-name: move;
+         }
+         @keyframes move{
+            0%{
+                transform: translate(0);
+            }
+            50%{
+                transform: translate(0,50px);
+            }
+            100%{
+                transform: translate(0);
+            }
+         }
+         .s3{
+            background-color: darkgreen;
+            animation-name: rotate;
+         }
+         @keyframes rotate{
+            0%{
+                transform: rotate(0);
+            }
+            100%{
+                transform: rotate(360deg);
+            }
+        }
+        .s4{
+            background-color: orange;
+            animation-name: pulse;
+         }
+         @keyframes pulse{
+            0%{
+                transform: scale(1);
+            }
+            100%{
+                transform: scale(1.5);
+            }
+        }
+        .s5{
+            background-color: gray;
+            animation-name: fade;
+         }
+         @keyframes fade{
+            0%{
+                opacity: 1;
+            }
+            50%{
+                opacity: 0;
+            }
+            100%{
+                opacity: 1;
+            }
+        }
+        .s6{
+            color: black;
+            border: 10px solid lightgrey;
+            border-top: 10px solid blue;
+            border-radius: 50%;
+            animation-name: rotate;
+        }
+        .box-move{
+            height: 80%;
+            width: 40%;
+            border: 1px dashed black;
+        }
+        .google{
+            height: 80%;
+            width: 40%;
+            border: 1px dashed black;
+        }
+        .box{
+            height: 100px;
+            width: 100px;
+            background-color: green;
+        }
+    </style>
+</head>
+<body>
+    <div class="con">
+        <div class="square s1">colour</div>
+        <div class="square s2">Move</div>
+        <div class="square s3">rotate</div>
+        <div class="square s4">pulse</div>
+        <div class="square s5">fade</div>
+        <div class="square s6">spin</div>
+    </div>
+    <div class="con">
+        <div class="box-move"></div>
+        <div class="google"></div>
+    </div>
+</body>
+</html>

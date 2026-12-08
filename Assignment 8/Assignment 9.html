@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            text-transform: capitalize;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            height: 500px;
+            width: 70%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: auto;
+            background-color: teal;
+        }
+        .box{
+            height: 80%;
+            width: 80%;
+            background-color: skyblue;
+        }
+        .box1{
+            border: 20px solid navy;
+            margin: 40px 60px 40px 75px;
+            height: 80%;
+            width: 80%;
+            background-color: blue;
+            padding: 70px 20px 40px 105px;
+        }
+        .box2{
+            text-align: center;
+            line-height: 130px;
+            height: 80%;
+            width: 80%;
+            background-color: orange;
+        }
+        .margin{
+            position: absolute;
+            left: 47%;
+            top: 17%;
+        }
+        .border{
+            position: absolute;
+            left: 47%;
+            top: 22%;
+            color: white;
+        }
+        .padding{
+            position: absolute;
+            left: 47%;
+            top: 32%;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <h1 align="center">Box Modeling</h1>
+    <div class="container">
+        <div class="box">
+            <p class="margin">margin</p>
+            <div class="box1">
+                <p class="border">border</p>
+                <p class="padding">padding</p>
+                <div class="box2"></div>
+                content
+            </div>
+        </div>
+    </div>
+</body>
+</html>
